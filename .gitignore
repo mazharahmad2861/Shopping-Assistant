@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+
+# Local data files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Policy text or generated files
+data/*.txt
+
+# Logs
+*.log
+
+# Uvicorn / FastAPI cache
+*.pid
